@@ -9,8 +9,7 @@
 {baseURL}
 ```
 
-
-### 응답 데이터
+### 요청 바디
 | key | 설명 | 타입 | 비고 |
 |:--------|:--------:|--------:|--------:|
 | title| 게시글 제목| String| |
@@ -18,10 +17,7 @@
 | wname| 작성자| String| |
 | content| 내용| String| |
 | date|작성일자| date| |
-| category|작성일자| date| |
-```
-...를 멤버로 갖는 post object의 배열을 받고 싶어요.
-```
+| category|카테고리| String| |
 
 ### 성공
 ```
