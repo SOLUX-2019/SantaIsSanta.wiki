@@ -10,11 +10,11 @@
 ### POST
 * [[GET] 모든 게시글 정보 조회](https://github.com/SOLUX-2019/SantaIsSanta/wiki/%5BGET%5D-%EB%AA%A8%EB%93%A0-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
 * [[POST] 게시글 작성](https://github.com/SOLUX-2019/SantaIsSanta/wiki/%5BPOST%5D-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%9E%91%EC%84%B1)
-* [[PATCH] 게시글 수정]
-* [[DELETE] 게시글 삭제]
+* [[PATCH] 게시글 수정](https://github.com/SOLUX-2019/SantaIsSanta/wiki/%5BPATCH%5D-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%88%98%EC%A0%95)
+* [[DELETE] 게시글 삭제](https://github.com/SOLUX-2019/SantaIsSanta/wiki/%5BDELETE%5D-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%82%AD%EC%A0%9C)
 
 ### COMMENT
-* [[GET] 댓글 정보 조회]
-* [[POST] 댓글 작성]()
-* [[PATCH] 댓글 정보 수정]()
-* [[DELETE] 댓글 정보 삭제]()
+* [[GET] 댓글 정보 조회](https://github.com/SOLUX-2019/SantaIsSanta/wiki/%5B%5BGET%5D-%EB%8C%93%EA%B8%80-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C%5D)
+* [[POST] 댓글 작성](https://github.com/SOLUX-2019/SantaIsSanta/wiki/%5BPOST%5D-%EB%8C%93%EA%B8%80-%EC%9E%91%EC%84%B1)
+* [[PATCH] 댓글 정보 수정](https://github.com/SOLUX-2019/SantaIsSanta/wiki/%5BPATCH%5D-%EB%8C%93%EA%B8%80-%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95)
+* [[DELETE] 댓글 정보 삭제](https://github.com/SOLUX-2019/SantaIsSanta/wiki/%5BDELETE%5D-%EB%8C%93%EA%B8%80-%EC%A0%95%EB%B3%B4-%EC%82%AD%EC%A0%9C)
