@@ -14,6 +14,24 @@
 |:--------|:--------:|--------:|--------:|
 | mid | 산 식별 id| Number| |
 
+```
+**프론트에서 요청바디 보내면 백에서 아래 응답 데이터 넘겨 주세요~**
+
+```
+### 응답 데이터
+| key | 설명 | 타입 | 비고 |
+|:--------|:--------:|--------:|--------:|
+| _id| 고유식별자| ObjectId| |
+| name| 산 이름| String| |
+| address| 산 주소| String| |
+| mid | 산 식별 id| Number| |
+| photo| 산 이미지| Number| |
+| content| 산 소개| String| |
+| review|한줄평| String| |
+| rescue|구조대 연락처| String| |
+| warning| 주의점| String| |
+| user_guide| 이용안내| String| |
+
 
 ### 성공
 ```
