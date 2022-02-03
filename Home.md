@@ -6,3 +6,9 @@
 
 ### Mountain
 * [[GET] 산 정보 조회](https://github.com/SOLUX-2019/SantaIsSanta/wiki/%5BGET%5D-%EC%82%B0-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
+
+### POST
+* [[GET] 게시글 정보 조회] ()
+
+### COMMENT
+* [[GET] 댓글 정보 조회] ()
