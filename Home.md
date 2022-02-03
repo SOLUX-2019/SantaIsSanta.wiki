@@ -9,6 +9,10 @@
 
 ### POST
 * [[GET] 모든 게시글 정보 조회](https://github.com/SOLUX-2019/SantaIsSanta/wiki/%5BGET%5D-%EB%AA%A8%EB%93%A0-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
+* [[POST] 게시글 작성]()
+* [[PATCH] 게시글 수정]()
+* [[DELETE] 게시글 삭제]()
 
 ### COMMENT
 * [[GET] 댓글 정보 조회] ()
+* [[POST] 댓글 작성]()
