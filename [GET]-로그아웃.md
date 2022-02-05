@@ -12,12 +12,13 @@
 ### 성공
 ```
 {
-    success: true
+   success: true
 }
 ```
 ### 실패
 ```
 { 
-     success: false, 
-     err }
+    success: false, 
+    err
+}
 ```
