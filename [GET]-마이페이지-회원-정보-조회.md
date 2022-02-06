@@ -5,7 +5,7 @@
 
 ### 요청 예시
 ```
-{baseURL}
+{baseURL}/api/user/info
 ```
 
 ### 요청 바디
