@@ -2,11 +2,11 @@
 
 > | 메소드 | 경로 | 짧은 설명 |
 > |:--------|:--------:|--------:|
-> | GET | /logout | 로그아웃 |
+> | GET | /api/user/logout | 로그아웃 |
 
 ### 요청 예시
 ```
-{baseURL}/logout
+{baseURL}/api/user/logout
 ```
 
 ### 성공
