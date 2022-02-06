@@ -13,8 +13,20 @@
 |:--------|:--------:|--------:|--------:|
 | _id | user _id | ObjectId| |
 
-### 성공
+### 성공(예시)
 ```
+{
+    "_id": "61fd3412030d7c761a525d9c",
+    "name": "test2019",
+    "id": "test2019",
+    "password": "$2b$10$IToENgMNYfmPpM8z61CnNeZN3jTlQCpDo8bJLvPhe8s27vF66kAEy",
+    "user_info": "test2019",
+    "birth": "2000-12-25T00:00:00.000Z",
+    "gender": false,
+    "__v": 0,
+    "token": "eyJhbGciOiJIUzI1NiJ9.NjFmZDM0MTIwMzBkN2M3NjFhNTI1ZDlj.qqe4aPly7ucl-vQRZBIi3RR0KNSApHAyRrLeiRfWmOk",
+    "badge_cnt": 0
+}
 ```
 ### 실패
 ```
