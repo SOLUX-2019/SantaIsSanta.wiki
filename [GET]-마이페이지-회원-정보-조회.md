@@ -30,7 +30,8 @@
 ```
 ### 실패
 ```
-success: false
+{
+    "success": false
 ```
 
 
