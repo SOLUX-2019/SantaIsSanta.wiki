@@ -2,11 +2,11 @@
 
 > | 메소드 | 경로 | 짧은 설명 |
 > |:--------|:--------:|--------:|
-> | PATCH | | 게시글 수정|
+> | POST | /community/post/modify | 게시글 수정|
 
 ### 요청 예시
 ```
-{baseURL}
+{baseURL} /community/post/modify
 ```
 
 ### 요청 바디
@@ -21,11 +21,16 @@
 
 ### 성공
 ```
-
+{
+     success: true
+}
 ```
 ### 실패
 ```
-
+{
+     success: false, 
+     err 
+}
 ```
 
 
