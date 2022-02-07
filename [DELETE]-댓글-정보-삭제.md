@@ -16,7 +16,10 @@
 
 ### 성공
 ```
-
+{
+    "success": true,
+    "message": "deleted"
+}
 ```
 ### 실패
 ```
