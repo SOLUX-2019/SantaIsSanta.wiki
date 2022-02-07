@@ -2,11 +2,11 @@
 
 > | 메소드 | 경로 | 짧은 설명 |
 > |:--------|:--------:|--------:|
-> | PATCH | | 댓글 수정|
+> | POST | /community/comment/modify | 댓글 수정|
 
 ### 요청 예시
 ```
-{baseURL}
+{baseURL} /community/comment/modify
 ```
 
 ### 요청 바디
@@ -14,15 +14,20 @@
 |:--------|:--------:|--------:|--------:|
 | pid| 게시글 id| Number| |
 | content| 내용| String| |
-| wname| 작성자 유저 닉네임| String| |
+| cid| 댓글 id | Number| |
 
 ### 성공
 ```
-
+{
+     success: true
+}
 ```
 ### 실패
 ```
-
+{ 
+     success: false, 
+     err 
+}
 ```
 
 
