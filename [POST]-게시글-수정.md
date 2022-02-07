@@ -14,10 +14,7 @@
 |:--------|:--------:|--------:|--------:|
 | pid| 게시글 id| Number| |
 | title| 게시글 제목| String| |
-| wname| 작성자| String| |
 | content| 내용| String| |
-| date|작성일자| date| |
-| category|카테고리| String| |
 
 ### 성공
 ```
