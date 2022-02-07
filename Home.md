@@ -12,6 +12,7 @@
 
 ### POST
 * [[GET] 모든 게시글 정보 조회](https://github.com/SOLUX-2019/SantaIsSanta/wiki/%5BGET%5D-%EB%AA%A8%EB%93%A0-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
+* [[GET] 특정 게시글 정보 조회](https://github.com/SOLUX-2019/SantaIsSanta/wiki/%5BGET%5D-%EC%BB%A4%EB%AE%A4%EB%8B%88%ED%8B%B0-%ED%8A%B9%EC%A0%95-%EA%B2%8C%EC%8B%9C%EB%AC%BC-%EC%A1%B0%ED%9A%8C)
 * [[POST] 게시글 작성](https://github.com/SOLUX-2019/SantaIsSanta/wiki/%5BPOST%5D-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%9E%91%EC%84%B1)
 * [[PATCH] 게시글 수정](https://github.com/SOLUX-2019/SantaIsSanta/wiki/%5BPATCH%5D-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%88%98%EC%A0%95)
 * [[DELETE] 게시글 삭제](https://github.com/SOLUX-2019/SantaIsSanta/wiki/%5BDELETE%5D-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%82%AD%EC%A0%9C)
