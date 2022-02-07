@@ -2,11 +2,11 @@
 
 > | 메소드 | 경로 | 짧은 설명 |
 > |:--------|:--------:|--------:|
-> | GET | | 게시글 정보 조회|
+> | GET | /community/post/one | 게시글 정보 조회|
 
 ### 요청 예시
 ```
-{baseURL}
+{baseURL} /community/post/one
 ```
 
 ### 요청 바디
@@ -26,13 +26,32 @@
 | category|카테고리| String| |
 | image|사진| String| |
 
-### 성공
+### 성공(예시)
 ```
-
+{
+    "_id": "61fffd4d3657f3895dffbcf7",
+    "category": "testdata4",
+    "title": "네번째 시범데이터 입니다",
+    "pid": 4,
+    "wname": "testdata",
+    "content": "4-test-data",
+    "date": "2022-02-06T16:54:37.690Z",
+    "__v": 0
+}
+```
+### 게시글이 없는 경우
+```
+{
+     Success: false,
+     message:"게시글이 없습니다."
+}
 ```
 ### 실패
 ```
-
+{ 
+     success: false, 
+     err 
+}
 ```
 
 
