@@ -12,15 +12,21 @@
 ### 요청 바디
 | key | 설명 | 타입 | 비고 |
 |:--------|:--------:|--------:|--------:|
-| pid| 게시글 id| Number| |
+| _id| 게시글 id| ObjectId| |
 
 ### 성공
 ```
-
+{ 
+     success:true,
+     message:"deleted"
+}
 ```
 ### 실패
 ```
-
+{ 
+    success: false, 
+    err
+}
 ```
 
 
