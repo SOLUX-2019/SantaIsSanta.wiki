@@ -31,6 +31,7 @@
 | rescue|구조대 연락처| String| |
 | warning| 주의점| String| |
 | user_guide| 이용안내| String| |
+| region| 지역| String| |
 
 
 ### 성공
